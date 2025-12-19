@@ -1,0 +1,39 @@
+{
+    "app": {
+        "title": "نظام سلامة السائح"
+    },
+    "home": {
+        "welcome": "مرحبًا، {{name}}",
+        "welcome_guest": "مرحبًا",
+        "subtitle": "سلامتك هي أولويتنا",
+        "safe_status": "أنت في أمان",
+        "last_updated": "آخر تحديث: {{time}}",
+        "digital_id": "الهوية الرقمية",
+        "my_location": "موقعي",
+        "getting_location_message": "جاري الحصول على موقعك...",
+        "emergency_contacts": "جهات الاتصال في حالات الطوارئ",
+        "police": "الشرطة",
+        "ambulance": "الإسعاف",
+        "helpline": "خط المساعدة",
+        "safety_tips": "نصائح السلامة",
+        "tips": {
+            "tip1": "حافظ على شحن هاتفك",
+            "tip2": "شارك موقعك مع جهات اتصال موثوقة",
+            "tip3": "ابق في مناطق مضاءة جيدًا في الليل",
+            "tip4": "ثق بحدسك"
+        }
+    },
+    "profile": {
+        "title": "الملف الشخصي",
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "passport": "جواز السفر",
+        "nationality": "الجنسية",
+        "emergency_contact": "جهة اتصال الطوارئ"
+    },
+    "alerts": {
+        "sos_sent": "تم إرسال تنبيه SOS",
+        "help_on_way": "المساعدة في الطريق"
+    }
+}

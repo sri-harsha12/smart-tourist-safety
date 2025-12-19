@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "name": "Taj Mahal",
+        "location": "Agra, Uttar Pradesh",
+        "description": "An immense mausoleum of white marble, built in Agra between 1631 and 1648 by order of the Mughal emperor Shah Jahan in memory of his favourite wife, the Taj Mahal is the jewel of Muslim art in India.",
+        "position": [
+            0,
+            0,
+            0
+        ],
+        "image": "/images/taj_mahal_real.jpg",
+        "riskLevel": "Low"
+    },
+    {
+        "id": 2,
+        "name": "Hawa Mahal",
+        "location": "Jaipur, Rajasthan",
+        "description": "The Hawa Mahal is a palace in Jaipur, India. It is constructed of red and pink sandstone.",
+        "position": [
+            2,
+            0,
+            0
+        ],
+        "image": "/images/hawa_mahal_real.jpg",
+        "riskLevel": "Low"
+    },
+    {
+        "id": 3,
+        "name": "Gateway of India",
+        "location": "Mumbai, Maharashtra",
+        "description": "The Gateway of India is an arch-monument built in the early 20th century in the city of Mumbai, India.",
+        "position": [
+            -2,
+            0,
+            0
+        ],
+        "image": "/images/gateway.jpg",
+        "riskLevel": "Medium"
+    },
+    {
+        "id": 4,
+        "name": "Qutub Minar",
+        "location": "New Delhi",
+        "description": "The Qutb Minar is a minaret and 'victory tower' that forms part of the Qutb complex.",
+        "position": [
+            0,
+            2,
+            0
+        ],
+        "image": "/images/taj_mahal_real.jpg",
+        "riskLevel": "Low"
+    },
+    {
+        "id": 5,
+        "name": "Mysore Palace",
+        "location": "Mysuru, Karnataka",
+        "description": "Mysore Palace is a historical palace and a royal residence at Mysore in the Indian State of Karnataka.",
+        "position": [
+            0,
+            -2,
+            0
+        ],
+        "image": "/images/hawa_mahal_real.jpg",
+        "riskLevel": "Low"
+    },
+    {
+        "id": 6,
+        "name": "Varanasi Ghats",
+        "location": "Varanasi, Uttar Pradesh",
+        "description": "Varanasi ghats are riverfront steps leading to the banks of the River Ganges.",
+        "position": [
+            2,
+            2,
+            0
+        ],
+        "image": "/images/varanasi_real.jpg",
+        "riskLevel": "Medium"
+    }
+]

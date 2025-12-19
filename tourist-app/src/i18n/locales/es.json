@@ -1,0 +1,67 @@
+{
+    "app": {
+        "title": "Seguridad Turística",
+        "loading": "Cargando..."
+    },
+    "home": {
+        "welcome": "¡Bienvenido, {{name}}!",
+        "welcome_guest": "¡Bienvenido, Turista!",
+        "subtitle": "Estás protegido por el Sistema de Seguridad Turística de la India",
+        "safe_status": "Estás seguro y rastreado",
+        "last_updated": "Última actualización: {{time}}",
+        "digital_id": "Identificación Digital",
+        "my_location": "Mi Ubicación",
+        "emergency_contacts": "Contactos de Emergencia",
+        "police": "Policía",
+        "ambulance": "Ambulancia",
+        "helpline": "Línea de Ayuda",
+        "safety_tips": "Consejos de Seguridad",
+        "tips": {
+            "tip1": "Mantén tu teléfono cargado en todo momento",
+            "tip2": "Comparte tu ubicación con tu familia",
+            "tip3": "Evita zonas aisladas después del anochecer",
+            "tip4": "Presiona el botón SOS en caso de emergencia"
+        }
+    },
+    "register": {
+        "title": "Registro de Turistas",
+        "subtitle": "Regístrate en el Sistema de Seguridad Turística de la India",
+        "personal_info": "Información Personal",
+        "travel_details": "Detalles del Viaje",
+        "emergency_contact": "Contacto de Emergencia",
+        "full_name": "Nombre Completo",
+        "nationality": "Nacionalidad",
+        "passport": "Número de Pasaporte",
+        "phone": "Número de Teléfono",
+        "email": "Dirección de Correo",
+        "arrival": "Fecha de Llegada",
+        "departure": "Fecha de Salida",
+        "hotel_name": "Nombre del Hotel",
+        "hotel_address": "Dirección del Hotel",
+        "contact_name": "Nombre del Contacto",
+        "relationship": "Relación",
+        "contact_phone": "Teléfono del Contacto",
+        "contact_email": "Correo del Contacto",
+        "back": "Atrás",
+        "next": "Siguiente",
+        "complete": "Completar Registro",
+        "success": "¡Registro Exitoso! ¡Bienvenido a la India!"
+    },
+    "panic": {
+        "help_button": "AYUDA SOS",
+        "sending": "ENVIANDO ALERTA EN {{seconds}}s",
+        "sent": "¡ALERTA ENVIADA!",
+        "cancel": "CANCELAR",
+        "help_on_way": "¡LA AYUDA ESTÁ EN CAMINO!",
+        "warning": "Rastreo de ubicación habilitado"
+    },
+    "profile": {
+        "title": "Mi Perfil",
+        "logout": "Cerrar Sesión",
+        "personal_info": "Información Personal",
+        "travel_info": "Información de Viaje",
+        "emergency_contacts": "Contactos de Emergencia",
+        "risk_score": "Puntaje de Riesgo",
+        "edit": "Editar Perfil"
+    }
+}

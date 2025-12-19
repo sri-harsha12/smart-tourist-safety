@@ -1,0 +1,39 @@
+{
+    "app": {
+        "title": "Système de Sécurité Touristique"
+    },
+    "home": {
+        "welcome": "Bienvenue, {{name}}",
+        "welcome_guest": "Bienvenue",
+        "subtitle": "Votre sécurité est notre priorité",
+        "safe_status": "Vous êtes en sécurité",
+        "last_updated": "Dernière mise à jour: {{time}}",
+        "digital_id": "Identité Numérique",
+        "my_location": "Ma Position",
+        "getting_location_message": "Obtention de votre position...",
+        "emergency_contacts": "Contacts d'Urgence",
+        "police": "Police",
+        "ambulance": "Ambulance",
+        "helpline": "Assistance",
+        "safety_tips": "Conseils de Sécurité",
+        "tips": {
+            "tip1": "Gardez votre téléphone chargé",
+            "tip2": "Partagez votre position avec des contacts de confiance",
+            "tip3": "Restez dans des zones bien éclairées la nuit",
+            "tip4": "Faites confiance à votre instinct"
+        }
+    },
+    "profile": {
+        "title": "Profil",
+        "name": "Nom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "passport": "Passeport",
+        "nationality": "Nationalité",
+        "emergency_contact": "Contact d'Urgence"
+    },
+    "alerts": {
+        "sos_sent": "Alerte SOS Envoyée",
+        "help_on_way": "Les secours sont en route"
+    }
+}

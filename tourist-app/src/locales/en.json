@@ -1,0 +1,76 @@
+{
+    "app": {
+        "title": "Tourist Safety System"
+    },
+    "home": {
+        "welcome": "Welcome, {{name}}",
+        "welcome_guest": "Welcome",
+        "subtitle": "Your safety is our priority",
+        "safe_status": "You are safe",
+        "last_updated": "Last updated: {{time}}",
+        "digital_id": "Digital ID",
+        "my_location": "My Location",
+        "getting_location_message": "Getting your location...",
+        "quick_actions": "Quick Actions",
+        "check_in": "Check In",
+        "safe_route": "Safe Route",
+        "explore_3d": "Explore 3D",
+        "view_360": "360° View",
+        "emergency_contacts": "Emergency Contacts",
+        "police": "Police",
+        "ambulance": "Ambulance",
+        "helpline": "Helpline",
+        "safety_tips": "Safety Tips",
+        "tips": {
+            "tip1": "Keep your phone charged",
+            "tip2": "Share your location with trusted contacts",
+            "tip3": "Stay in well-lit areas at night",
+            "tip4": "Trust your instincts"
+        }
+    },
+    "weather": {
+        "current": "Current Weather",
+        "forecast": "7-Day Forecast",
+        "today": "Today",
+        "desc": {
+            "clear": "Clear Sky",
+            "cloudy": "Partly Cloudy",
+            "foggy": "Foggy",
+            "rainy": "Rainy",
+            "snow": "Snow",
+            "storm": "Thunderstorm",
+            "default": "Clear"
+        }
+    },
+    "features": {
+        "report_zone": {
+            "title": "Report Unsafe Zone",
+            "desc": "Help the community by reporting unsafe areas or suspicious activities"
+        },
+        "solo_mode": {
+            "title": "Solo Traveller Mode",
+            "desc": "Activate automated safety checks and police monitoring for your solo trip"
+        },
+        "group_mode": {
+            "title": "Group Safety Mode",
+            "desc": "Create a private group, track family members, and stay connected"
+        },
+        "emergency_services": {
+            "title": "Emergency Services Nearby",
+            "desc": "Find hospitals, police stations, and emergency contacts near you"
+        }
+    },
+    "profile": {
+        "title": "Profile",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "passport": "Passport",
+        "nationality": "Nationality",
+        "emergency_contact": "Emergency Contact"
+    },
+    "alerts": {
+        "sos_sent": "SOS Alert Sent",
+        "help_on_way": "Help is on the way"
+    }
+}

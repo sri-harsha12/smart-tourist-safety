@@ -1,0 +1,39 @@
+{
+    "app": {
+        "title": "観光客安全システム"
+    },
+    "home": {
+        "welcome": "ようこそ、{{name}}さん",
+        "welcome_guest": "ようこそ",
+        "subtitle": "あなたの安全が私たちの最優先事項です",
+        "safe_status": "安全です",
+        "last_updated": "最終更新: {{time}}",
+        "digital_id": "デジタルID",
+        "my_location": "現在地",
+        "getting_location_message": "位置情報を取得中...",
+        "emergency_contacts": "緊急連絡先",
+        "police": "警察",
+        "ambulance": "救急車",
+        "helpline": "ヘルプライン",
+        "safety_tips": "安全のヒント",
+        "tips": {
+            "tip1": "携帯電話を充電しておく",
+            "tip2": "信頼できる連絡先と位置情報を共有する",
+            "tip3": "夜間は明るい場所に留まる",
+            "tip4": "直感を信じる"
+        }
+    },
+    "profile": {
+        "title": "プロフィール",
+        "name": "名前",
+        "email": "メール",
+        "phone": "電話番号",
+        "passport": "パスポート",
+        "nationality": "国籍",
+        "emergency_contact": "緊急連絡先"
+    },
+    "alerts": {
+        "sos_sent": "SOSアラート送信済み",
+        "help_on_way": "助けが向かっています"
+    }
+}

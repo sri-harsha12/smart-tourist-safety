@@ -1,0 +1,20 @@
+{
+    "name": "tourist-safety-ai-engine",
+    "version": "1.0.0",
+    "description": "AI/ML Engine for Tourist Safety Anomaly Detection",
+    "main": "src/app.py",
+    "scripts": {
+        "start": "python src/app.py",
+        "train": "python src/train_models.py",
+        "test": "pytest tests/"
+    },
+    "keywords": [
+        "ai",
+        "ml",
+        "anomaly-detection",
+        "lstm",
+        "isolation-forest"
+    ],
+    "author": "SIH Team",
+    "license": "MIT"
+}

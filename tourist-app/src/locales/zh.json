@@ -1,0 +1,76 @@
+{
+    "app": {
+        "title": "游客安全系统"
+    },
+    "home": {
+        "welcome": "欢迎，{{name}}",
+        "welcome_guest": "欢迎",
+        "subtitle": "您的安全是我们的首要任务",
+        "safe_status": "您很安全",
+        "last_updated": "最后更新：{{time}}",
+        "digital_id": "数字身份证",
+        "my_location": "我的位置",
+        "getting_location_message": "正在获取您的位置...",
+        "quick_actions": "快速操作",
+        "check_in": "签到",
+        "safe_route": "安全路线",
+        "explore_3d": "3D探索",
+        "view_360": "360°全景",
+        "emergency_contacts": "紧急联系人",
+        "police": "警察",
+        "ambulance": "救护车",
+        "helpline": "服务热线",
+        "safety_tips": "安全提示",
+        "tips": {
+            "tip1": "保持手机电量充足",
+            "tip2": "与信任的联系人分享您的位置",
+            "tip3": "夜间停留在光线充足的地方",
+            "tip4": "相信您的直觉"
+        }
+    },
+    "weather": {
+        "current": "实时天气",
+        "forecast": "7天预报",
+        "today": "今天",
+        "desc": {
+            "clear": "晴朗",
+            "cloudy": "多云",
+            "foggy": "有雾",
+            "rainy": "下雨",
+            "snow": "下雪",
+            "storm": "雷暴",
+            "default": "晴"
+        }
+    },
+    "features": {
+        "report_zone": {
+            "title": "报告危险区域",
+            "desc": "通过报告不安全区域或可疑活动来帮助社区"
+        },
+        "solo_mode": {
+            "title": "独行旅客模式",
+            "desc": "为您的独自旅行激活自动安全检查和警察监控"
+        },
+        "group_mode": {
+            "title": "团体安全模式",
+            "desc": "创建私人小组，追踪家庭成员并保持联系"
+        },
+        "emergency_services": {
+            "title": "附近的紧急服务",
+            "desc": "查找您附近的医院、警察局和紧急联系人"
+        }
+    },
+    "profile": {
+        "title": "个人资料",
+        "name": "姓名",
+        "email": "电子邮件",
+        "phone": "电话",
+        "passport": "护照",
+        "nationality": "国籍",
+        "emergency_contact": "紧急联系人"
+    },
+    "alerts": {
+        "sos_sent": "SOS警报已发送",
+        "help_on_way": "救援正在路上"
+    }
+}
