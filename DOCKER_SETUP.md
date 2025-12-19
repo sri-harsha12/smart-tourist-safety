@@ -129,7 +129,7 @@ POSTGRES_HOST=localhost
 POSTGRES_PORT=5432
 POSTGRES_DB=tourist_safety
 POSTGRES_USER=postgres
-POSTGRES_PASSWORD=tourist_safety_2024
+POSTGRES_PASSWORD=#add your password
 
 JWT_SECRET=super_secret_jwt_key_for_tourist_safety_system_2024_change_in_production
 JWT_EXPIRE=7d
